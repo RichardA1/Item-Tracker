@@ -1,0 +1,68 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Item Tracker",
+        "description": "Give this tracker a name (e.g. Medications, Tools, Books).",
+        "data": {
+          "title": "Tracker Name"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "A tracker with that name already exists."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Item Tracker",
+        "menu_options": {
+          "add_item": "Add a new item",
+          "edit_item": "Edit an existing item",
+          "delete_item": "Delete an item"
+        }
+      },
+      "add_item": {
+        "title": "Add Item",
+        "data": {
+          "name": "Name",
+          "quantity": "Quantity",
+          "unit": "Unit (e.g. pills, ml, kg)",
+          "image": "Photo path (e.g. /media/local/photo.jpg)"
+        }
+      },
+      "edit_item": {
+        "title": "Edit Item",
+        "data": {
+          "item_id": "Select item to edit"
+        }
+      },
+      "edit_item_details": {
+        "title": "Edit Item",
+        "data": {
+          "name": "Name",
+          "quantity": "Quantity",
+          "unit": "Unit (e.g. pills, ml, kg)",
+          "image": "Photo path (e.g. /media/local/photo.jpg)"
+        }
+      },
+      "delete_item": {
+        "title": "Delete Item",
+        "description": "Warning: {warning}",
+        "data": {
+          "item_id": "Select item to delete",
+          "confirm": "I understand this cannot be undone"
+        }
+      }
+    },
+    "error": {
+      "name_required": "Name is required.",
+      "title_required": "Tracker name is required.",
+      "confirm_required": "Please tick the confirmation box."
+    },
+    "abort": {
+      "no_items": "No items have been added yet."
+    }
+  }
+}

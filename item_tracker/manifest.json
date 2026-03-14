@@ -1,0 +1,13 @@
+{
+  "domain": "item_tracker",
+  "name": "Item Tracker",
+  "version": "1.0.0",
+  "documentation": "https://github.com/RichardA1/item-tracker",
+  "issue_tracker": "https://github.com/RichardA1/item-tracker/issues",
+  "codeowners": ["@RichardA1"],
+  "requirements": [],
+  "dependencies": [],
+  "config_flow": true,
+  "iot_class": "local_push",
+  "integration_type": "service"
+}
